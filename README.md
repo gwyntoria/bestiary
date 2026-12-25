@@ -28,10 +28,7 @@
 ~/.codex/pets/
 ├── KKengEE/
 │   ├── pet.json
-│   └── KKengEE-v2.png
-└── RyeoWoo/
-    ├── pet.json
-    └── RyeoWoo-v2.png
+│   └── KKengEE.png
 ```
 
 只需创建想安装的角色目录。`preview.gif` 仅供图鉴展示。
