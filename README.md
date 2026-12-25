@@ -1,13 +1,10 @@
-# Gwyntoria Bestiary · 格温托利亚异兽志
+# Gwyntoria Bestiary
 
 *A living bestiary of tiny familiars inhabiting your coding realm.*
 
-城堡的抄写室里住着两只使魔。翻开图鉴，选一只陪你在 Codex 里写代码。
-
 | [RyeoWoo](RyeoWoo/) · ITZY Chaeryeong | [KKengEE](KKengEE/) · ITZY Yeji |
 | :---: | :---: |
-| ![RyeoWoo 橘色小狐狸的动作预览](RyeoWoo/preview.gif) | ![KKengEE 灰白小猫的动作预览](KKengEE/preview.gif) |
-| **巡夜的橘狐** · 夜里沿着书架巡视，尾巴尖亮得像一小簇烛火。 | **守卷的灰白猫** · 白天伏在羊皮卷上打盹，一听见羽毛笔刮纸就竖起耳朵。 |
+| ![RyeoWoo](RyeoWoo/preview.gif) | ![KKengEE](KKengEE/preview.gif) |
 
 ## 用 gwyn 召唤
 
