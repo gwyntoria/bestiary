@@ -4,15 +4,15 @@
 
 ## [KKengEE](KKengEE/) · ITZY Yeji
 
-![KKengEE](KKengEE/preview.gif)
+<img src="KKengEE/preview.gif" alt="KKengEE" width="30%">
 
 ## [LiLi](LiLi/) · ITZY Lia
 
-![LiLi](LiLi/preview.gif)
+<img src="LiLi/preview.gif" alt="LiLi" width="30%">
 
 ## [RyeoWoo](RyeoWoo/) · ITZY Chaeryeong
 
-![RyeoWoo](RyeoWoo/preview.gif)
+<img src="RyeoWoo/preview.gif" alt="RyeoWoo" width="30%">
 
 ## 使用方法
 
