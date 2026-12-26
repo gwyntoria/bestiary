@@ -53,4 +53,4 @@
 
 ## References
 
-KKengEE、LiLi、RyeoWoo 的姿势设计参考 [@yusuwu528(Threads)](https://www.threads.com/@yusuwu528?igshid=NTc4MTIwNjQ2YQ==) 老师的作品 [【指路】](https://www.threads.com/share/BAFDZWWAQA)。
+KKengEE、LiLi、RyuJJi、RyeoWoo、NAong 的姿势设计参考 [@yusuwu528(Threads)](https://www.threads.com/@yusuwu528?igshid=NTc4MTIwNjQ2YQ==) 老师的作品 [【指路】](https://www.threads.com/share/BAFDZWWAQA)。
