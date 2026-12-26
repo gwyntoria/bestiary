@@ -14,6 +14,12 @@
   <img src="LiLi/preview.gif" alt="LiLi" width="50%">
 </p>
 
+## [RyuJJi](RyuJJi/) · ITZY Ryujin
+
+<p align="center">
+  <img src="RyuJJi/preview.gif" alt="RyuJJi" width="50%">
+</p>
+
 ## [RyeoWoo](RyeoWoo/) · ITZY Chaeryeong
 
 <p align="center">
